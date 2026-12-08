@@ -1,14 +1,13 @@
 const brands = [
-    { name: "AirBNB", img: "img/AirBNB.png" },
-    { name: "IFood", img: "img/IFood.png" }, 
-    { name: "Localiza", img:"img/Localiza.png" }, 
-    { name: "NU", img:"img/NU.png" },
-    { name: "Uber", img:"img/Uber.png" }
+    { name: "BYD", img: "img/BYD.png" },
+    { name: "Honda", img: "img/Honda.png" }, 
+    { name: "Toyota", img:"img/Toyota.png" }, 
+    { name: "Volkswagon", img:"img/Volkswagon.png" }
   ];
 
-const category = "Mobilidade e Aluguel de Veículos"
+const category = "Carros"
 
-const attributes = ["Aventura", "Liberdade", "Descoberta", "Escapar", "Dinâmico", "Ousadia", "Flexível", "Revolucionária", "Orgulho", "Perfeição", "Reconhecimento", "Sucesso", "Conquista", "Autoconfiança", "Status", "Empoderamento", "Desenvolvimento pessoal", "Exclusividade", "Independência", "Superior", "Autonomia", "Alegria", "Despreocupação", "Prazer", "Otimismo", "Mente aberta", "Felicidade", "Satisfação", "Razão", "Eficiência", "Precisão", "Simplicidade", "Prático", "Expertise", "Funcional", "Experiente", "Valor", "Acessível", "Econômica", "Tecnológica", "Segurança", "Atencioso", "Proximidade", "Paz de espírito", "Cordial", "Conforto", "Pertencimento", "Confiável", "Confiança", "Parceira", "Completa", "Entusiasmo", "Inspiração", "Diversão", "Ludicidade", "Individualidade", "Exploração", "Curiosidade", "Vibrante", "Jovem", "Ágil", "Inovadora", "Original"];
+const attributes = ["Aventura","Liberdade","Descoberta","Escapar","Não convencional","Arriscado","Liberação","Ousadia","Revolucionária","Orgulho","Perfeição","Reconhecimento","Sucesso","Sofisticação","Conquista","Confiança","Poderoso","Forte","Exclusividade","Superior","Ambição","Alegria","Despreocupação","Prazer","Alívio","Relaxamento","Otimismo","Mente aberta","Estar em paz comigo mesma","Satisfação","Conforto","Disciplina","Controle","Razão","Eficiência","Precisão","Pragmático","Prático","Funcional","Experiente","Comprovado","Segurança","Proximidade","proteção","Paz de espírito","Se sentir em casa","Aceitação pelos outros","Confiável","Confiar","Parceira","Entusiasmo","Ânimo pela vida","Inspiração","Vitalidade","Diversão","Individualidade","Exploração","Curiosidade","Mudança","Trend","Criatividade","Inovadora"];
 
 const pretest_attributes = [
   "Quente", 
@@ -38,4 +37,4 @@ const pretest_images_multiple = [
 ]
 
 
-const survey_name = "Localiza Rental Services Survey"
+const survey_name = "Honda Cars Survey"

@@ -1570,11 +1570,10 @@ const preload = {
     "pretest_img/pretest_icecube.png",
     "pretest_img/pretest_ocean.png",
     "pretest_img/pretest_clock.png",
-    "img/AirBNB.png",
-    "img/IFood.png",
-    "img/Localiza.png",
-    "img/NU.png",
-    "img/Uber.png",
+    "img/BYD.png",
+    "img/Honda.png",
+    "img/Toyota.png",
+    "img/Volkswagon.png"
   ],
 };
 
@@ -2246,7 +2245,7 @@ timeline.push({
     const rdud = params.get("rdud") || "";
     const state = params.get("state") || "";
 
-    const FINAL_URL = `https://sw2.decipherinc.com/survey/selfserve/34fd/261113?list=1&rdud=$rdud&state=${encodeURIComponent(state)}&rdud=${encodeURIComponent(rdud)}`;
+    const FINAL_URL = `https://sw2.decipherinc.com/survey/selfserve/34fd/261201?list=1&rdud=$rdud&state=${encodeURIComponent(state)}&rdud=${encodeURIComponent(rdud)}`;
 
     console.log("RDUD =", rdud);
     console.log("STATE =", state);
